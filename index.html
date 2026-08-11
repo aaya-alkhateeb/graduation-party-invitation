@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#fbf7ef">
+    <meta name="robots" content="index,follow">
+
+    <title>دعوة حفل التخرج</title>
+    <meta
+      name="description"
+      content="دعوة لمشاركتنا فرحة تخرّجنا."
+    >
+
+    <!-- تعمل المسارات النسبية محليًا؛ استبدليها بروابط مطلقة بعد معرفة رابط النشر النهائي. -->
+    <link rel="canonical" href="./" vite-ignore>
+
+    <link rel="icon" href="assets/media/social/favicon.ico" sizes="any">
+    <link rel="icon" href="assets/media/social/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/media/social/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/media/social/apple-touch-icon-180.png">
+    <link
+      rel="preload"
+      href="assets/fonts/decotype-naskh-swashes.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    >
+    <link
+      rel="preload"
+      href="assets/media/illustrations/sister-1-illustration.avif"
+      as="image"
+      type="image/avif"
+      imagesrcset="assets/media/illustrations/sister-1-illustration-350.avif 350w, assets/media/illustrations/sister-1-illustration.avif 700w"
+      imagesizes="(min-width: 48rem) 240px, 46vw"
+      fetchpriority="high"
+    >
+
+    <script>
+      document.documentElement.classList.add("js");
+      window.setTimeout(function () {
+        document.documentElement.classList.remove("show-opening");
+        var openingScreen = document.querySelector("[data-opening-screen]");
+        if (openingScreen) openingScreen.hidden = true;
+      }, 700);
+
+      try {
+        if (
+          !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+          !window.localStorage.getItem("graduation-invitation:intro-seen")
+        ) {
+          document.documentElement.classList.add("show-opening");
+        }
+      } catch (error) {
+        console.error("Error checking for reduced motion preference:", error);
+      }
+    </script>
+
+    <meta property="og:locale" content="ar_JO">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="./" vite-ignore>
+    <meta property="og:title" content="دعوة حفل التخرج">
+    <meta property="og:description" content="ندعوكم لمشاركتنا فرحة تخرّجنا.">
+    <meta property="og:image" content="assets/media/social/og-invitation-1200x630.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="دعوة حفل تخرج آية الخطيب ونعمة الخطيب في 13 أغسطس 2026">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="دعوة حفل التخرج">
+    <meta name="twitter:description" content="ندعوكم لمشاركتنا فرحة تخرّجنا.">
+    <meta name="twitter:image" content="assets/media/social/og-invitation-1200x630.jpg">
+    <meta name="twitter:image:alt" content="دعوة حفل تخرج آية الخطيب ونعمة الخطيب في 13 أغسطس 2026">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "حفل تخرج آية الخطيب ونعمة الخطيب",
+        "description": "ندعوكم لمشاركتنا فرحة تخرّجنا.",
+        "startDate": "2026-08-13T17:00:00+03:00",
+        "inLanguage": "ar",
+        "location": {
+          "@type": "Place",
+          "name": "جبل الأميرة رحمة - الزرقاء"
+        },
+        "url": "./",
+        "image": "assets/media/social/og-invitation-1200x630.jpg"
+      }
+    </script>
+    <noscript>
+      <style>
+        [data-countdown-grid],
+        .invitation-actions,
+        .action-status,
+        [data-map-toggle],
+        .rsvp-form {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script type="module" src="assets/js/main.js"></script>
+  </head>
+  <body>
+
+    <a class="skip-link" href="#main-content">تخطّي إلى المحتوى</a>
+
+    <div class="opening-screen" data-opening-screen aria-hidden="true">
+      <div class="opening-screen__mark">
+        <img
+          src="assets/media/motion/graduation-cap-motion-layered.svg"
+          width="320"
+          height="260"
+          alt=""
+        >
+        <span class="opening-screen__initials display-text" aria-hidden="true">آ · ن</span>
+      </div>
+    </div>
+
+    <header class="site-header" aria-label="رأس الدعوة">
+      <div class="site-header__inner">
+        <a class="site-mark display-text" href="#hero" aria-label="العودة إلى بداية الدعوة">
+          فرحتنا وحدة
+        </a>
+        <nav class="site-nav" aria-label="أقسام الدعوة">
+          <a href="#graduates">الخريجتان</a>
+          <a href="#event-details" data-mobile-nav>التفاصيل</a>
+          <a href="#location">الموقع</a>
+          <a href="#rsvp" data-mobile-nav>تأكيد الحضور</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <h1 class="sr-only" id="hero-title">دعوة حفل تخرج آية الخطيب ونعمة الخطيب</h1>
+
+        <img
+          class="hero__corner hero__corner--end"
+          src="assets/media/decorations/corner-arch-diamond-gold.svg"
+          width="320"
+          height="320"
+          alt=""
+          aria-hidden="true"
+        >
+        <img
+          class="hero__confetti"
+          src="assets/media/decorations/confetti-cluster-burgundy.svg"
+          width="720"
+          height="220"
+          alt=""
+          aria-hidden="true"
+        >
+
+        <div class="hero__layout section-shell">
+          <div class="hero__copy">
+            <p class="hero__occasion display-text">﴿ وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾</p>
+            <p class="hero__invitation" >بكل الفخر والفرح</p>
+            <p class="hero__occasion display-text">ندعوكم لمشاركتنا فرحة تخرّجنا</p>
+
+            <svg class="hero__divider motion-stroke" data-motion-stroke viewBox="0 0 800 96" width="800" height="96" aria-hidden="true" focusable="false">
+              <path pathLength="1" d="M24 48H344" />
+              <path pathLength="1" d="M456 48H776" />
+              <path pathLength="1" d="M400 18 430 48 400 78 370 48Z" />
+              <circle pathLength="1" cx="400" cy="48" r="9" />
+            </svg>
+
+            <a class="button button--primary hero__cta" href="#rsvp">
+              تأكيد الحضور
+            </a>
+
+            <img
+              class="hero__sparkles"
+              src="assets/media/decorations/sparkles-set.svg"
+              width="240"
+              height="96"
+              alt=""
+              aria-hidden="true"
+            >
+          </div>
+
+          <div class="hero__portraits" role="group" aria-label="صورتا الخريجتين آية ونعمة">
+            <figure class="hero-portrait hero-portrait--first">
+              <div class="hero-portrait__stage">
+                <span class="hero-portrait__wash" aria-hidden="true"></span>
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="assets/media/illustrations/sister-1-illustration-350.avif 350w, assets/media/illustrations/sister-1-illustration.avif 700w"
+                    sizes="(min-width: 48rem) 240px, 46vw"
+                  >
+                  <source
+                    type="image/webp"
+                    srcset="assets/media/illustrations/sister-1-illustration-350.webp 350w, assets/media/illustrations/sister-1-illustration.webp 700w"
+                    sizes="(min-width: 48rem) 240px, 46vw"
+                  >
+                  <img
+                    class="hero-portrait__image"
+                    src="assets/media/illustrations/sister-1-illustration.png"
+                    width="700"
+                    height="1327"
+                    alt="رسم فني لآية الخطيب بزي التخرج وهي تحمل باقات ورد"
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high"
+                    data-media-fallback
+                  >
+                </picture>
+                <img
+                  class="hero-portrait__frame"
+                  src="assets/media/decorations/portrait-frame-burgundy.svg"
+                  width="800"
+                  height="1000"
+                  alt=""
+                  aria-hidden="true"
+                >
+                <img
+                  class="hero-portrait__cap"
+                  src="assets/media/decorations/graduation-cap-static-burgundy.svg"
+                  width="320"
+                  height="240"
+                  alt=""
+                  aria-hidden="true"
+                >
+              </div>
+            </figure>
+
+            <figure class="hero-portrait hero-portrait--second">
+              <div class="hero-portrait__stage">
+                <span class="hero-portrait__wash" aria-hidden="true"></span>
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="assets/media/illustrations/sister-2-illustration-350.avif 350w, assets/media/illustrations/sister-2-illustration.avif 700w"
+                    sizes="(min-width: 48rem) 240px, 46vw"
+                  >
+                  <source
+                    type="image/webp"
+                    srcset="assets/media/illustrations/sister-2-illustration-350.webp 350w, assets/media/illustrations/sister-2-illustration.webp 700w"
+                    sizes="(min-width: 48rem) 240px, 46vw"
+                  >
+                  <img
+                    class="hero-portrait__image"
+                    src="assets/media/illustrations/sister-2-illustration.png"
+                    width="700"
+                    height="1326"
+                    alt="رسم فني لنعمة الخطيب بزي تخرج وردي في وضعية جلوس"
+                    loading="eager"
+                    decoding="async"
+                    data-media-fallback
+                  >
+                </picture>
+                <img
+                  class="hero-portrait__frame"
+                  src="assets/media/decorations/portrait-frame-rose.svg"
+                  width="800"
+                  height="1000"
+                  alt=""
+                  aria-hidden="true"
+                >
+                <img
+                  class="hero-portrait__cap"
+                  src="assets/media/decorations/graduation-cap-static-rose.svg"
+                  width="320"
+                  height="240"
+                  alt=""
+                  aria-hidden="true"
+                >
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="graduates-section" id="graduates" aria-labelledby="graduates-title">
+        <div class="section-shell">
+          <div class="section-heading section-heading--center">
+            <p class="eyebrow">فرحتان في بيتٍ واحد</p>
+            <h2 class="section-title display-text" id="graduates-title">الخريجتان</h2>
+            <svg class="section-divider motion-stroke" data-motion-stroke viewBox="0 0 800 96" width="800" height="96" aria-hidden="true" focusable="false">
+              <path pathLength="1" d="M24 48H344" />
+              <path pathLength="1" d="M456 48H776" />
+              <path pathLength="1" d="M400 18 430 48 400 78 370 48Z" />
+              <circle pathLength="1" cx="400" cy="48" r="9" />
+            </svg>
+          </div>
+
+          <ul class="graduate-pair">
+            <li class="graduate-story graduate-story--aya">
+              <span class="graduate-story__number" aria-hidden="true">01</span>
+              <div class="graduate-story__copy">
+                <h3 class="graduate-story__name display-text" id="graduate-aya">آية الخطيب</h3>
+                <p class="graduate-story__study">هندسة البرمجيات</p>
+              </div>
+              <p class="graduate-story__grade">
+                <strong><bdi>3.85</bdi></strong>
+              </p>
+            </li>
+
+            <li class="graduate-story graduate-story--naama">
+              <span class="graduate-story__number" aria-hidden="true">02</span>
+              <div class="graduate-story__copy">
+                <h3 class="graduate-story__name display-text" id="graduate-naama">نعمة الخطيب</h3>
+                <p class="graduate-story__study">التوجيهي</p>
+              </div>
+              <p class="graduate-story__grade">
+                <strong><bdi>86.6٪</bdi></strong>
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="event-section" id="event-details" aria-labelledby="event-title">
+        <div class="section-shell event-section__layout">
+          <div class="event-section__heading">
+            <p class="section-note">يسعدنا أن نشارك هذه اللحظة معكم</p>
+            <h2 class="section-title display-text" id="event-title">موعد الحفل</h2>
+          </div>
+
+          <dl class="event-details-list">
+            <div class="event-detail event-detail--featured">
+              <dt>اليوم والتاريخ</dt>
+              <dd><time datetime="2026-08-13"><span data-event-day-label>الخميس</span>، <span data-event-date-label>13 أغسطس 2026</span></time></dd>
+            </div>
+            <div class="event-detail">
+              <dt>الوقت</dt>
+              <dd><time datetime="17:00" data-event-time-label>الساعة 5:00 م</time></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="countdown-section" id="countdown" aria-labelledby="countdown-title" data-event-date>
+        <div class="section-shell countdown-section__inner">
+          <p class="eyebrow">موعدنا يقترب</p>
+          <h2 class="section-title display-text" id="countdown-title">نعدّ الأيام للقائكم</h2>
+          <div class="countdown-grid" aria-hidden="true" data-countdown-grid>
+            <span class="countdown-unit--days"><strong data-countdown-days>00</strong><small>يوم</small></span>
+            <span class="countdown-unit--hours"><strong data-countdown-hours>00</strong><small>ساعة</small></span>
+            <span class="countdown-unit--minutes"><strong data-countdown-minutes>00</strong><small>دقيقة</small></span>
+            <span class="countdown-unit--seconds"><strong data-countdown-seconds>00</strong><small>ثانية</small></span>
+          </div>
+          <p class="countdown-finished display-text" data-countdown-finished hidden>حلّ موعد فرحتنا، حيّاكم الله</p>
+          <p class="sr-only" data-countdown-accessible aria-live="polite" aria-atomic="true">جارٍ حساب الوقت المتبقي للحفل.</p>
+          <div class="invitation-actions" role="group" aria-label="إجراءات الدعوة">
+            <button class="button button--secondary" type="button" data-calendar-download>إضافة إلى التقويم</button>
+            <button class="button button--secondary" type="button" data-share-invitation>مشاركة الدعوة</button>
+          </div>
+          <p class="action-status" data-invitation-action-status role="status" aria-live="polite"></p>
+          <noscript>
+            <p class="noscript-note">تنزيل التقويم ومشاركة الرابط والعداد التفاعلي تحتاج إلى تفعيل JavaScript، بينما تبقى تفاصيل الموعد ظاهرة أعلاه.</p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="location-section" id="location" aria-labelledby="location-title" data-map-section>
+        <div class="section-shell location-section__layout">
+          <div class="location-section__copy">
+            <p class="eyebrow">الموقع والوصول</p>
+            <h2 class="section-title display-text" id="location-title">هنا تكتمل فرحتنا</h2>
+          </div>
+
+          <div class="location-card" role="group" aria-label="بطاقة موقع الحفل">
+            <img
+              class="location-card__corner"
+              src="assets/media/decorations/corner-arch-diamond-gold-compact.svg"
+              width="240"
+              height="240"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            >
+            <p class="location-card__label">مكان الحفل</p>
+            <address class="location-card__address display-text" data-event-location>جبل الأميرة رحمة - الزرقاء</address>
+            <div class="location-card__actions">
+              <button
+                class="button button--secondary"
+                type="button"
+                data-map-toggle
+                aria-expanded="false"
+                aria-controls="invitation-map"
+                disabled
+              >
+                عرض الموقع على الخريطة
+              </button>
+              <a
+                class="button button--secondary location-card__directions"
+                href="https://maps.app.goo.gl/ZKHyTfzYkvXeTQ4X7"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                فتح الاتجاهات
+              </a>
+            </div>
+            <div
+              class="location-card__map"
+              id="invitation-map"
+              data-map-frame-host
+              hidden
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rsvp section-shell section-shell--narrow" id="rsvp" aria-labelledby="rsvp-title">
+        <p class="eyebrow">تأكيد الحضور</p>
+        <h2 class="section-title display-text" id="rsvp-title">يسعدنا تأكيد حضوركم</h2>
+        <p id="rsvp-help">يُرسل ردك إلى قائمة حضور خاصة لا يطّلع عليها زوار الدعوة.</p>
+        <noscript>
+          <p class="noscript-note">تأكيد الحضور يحتاج إلى تفعيل JavaScript حتى يمكن إرسال النموذج بأمان.</p>
+        </noscript>
+        <form class="rsvp-form" data-rsvp-form novalidate aria-describedby="rsvp-help" aria-busy="false">
+          <div class="field">
+            <label for="guest-name">الاسم <span aria-hidden="true">*</span></label>
+            <input id="guest-name" name="guestName" type="text" autocomplete="name" maxlength="80" aria-describedby="guest-name-error" required>
+            <p class="field-error" id="guest-name-error" data-error-for="guestName"></p>
+          </div>
+
+          <fieldset class="field field--choice" aria-describedby="attendance-error">
+            <legend>هل ستتمكن من الحضور؟ <span aria-hidden="true">*</span></legend>
+            <div class="choice-list">
+              <label><input type="radio" name="attendance" value="attending" aria-describedby="attendance-error" required> سأحضر</label>
+              <label><input type="radio" name="attendance" value="declined" aria-describedby="attendance-error"> أعتذر عن الحضور</label>
+            </div>
+            <p class="field-error" id="attendance-error" data-error-for="attendance"></p>
+          </fieldset>
+
+          <div class="field" data-rsvp-guest-count>
+            <label for="guest-count">عدد الحضور</label>
+            <input id="guest-count" name="guestCount" type="number" inputmode="numeric" min="1" step="1" aria-describedby="guest-count-hint guest-count-error">
+            <small class="field-hint" id="guest-count-hint" data-max-guests-hint>يظهر هذا الحقل عند اختيار الحضور.</small>
+            <p class="field-error" id="guest-count-error" data-error-for="guestCount"></p>
+          </div>
+
+          <div class="field">
+            <label for="guest-note">ملاحظة <span class="field__optional">(اختيارية)</span></label>
+            <textarea id="guest-note" name="note" rows="4" maxlength="500" aria-describedby="guest-note-hint guest-note-error"></textarea>
+            <small class="field-hint" id="guest-note-hint">يمكنك إضافة ملاحظة قصيرة بحد أقصى 500 حرف.</small>
+            <p class="field-error" id="guest-note-error" data-error-for="note"></p>
+          </div>
+
+          <div class="form-honeypot" aria-hidden="true">
+            <label for="guest-website">اترك هذا الحقل فارغًا</label>
+            <input id="guest-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="button button--primary rsvp-form__submit" type="submit" data-rsvp-submit aria-busy="false" disabled>
+            <span data-rsvp-submit-label>إرسال التأكيد</span>
+          </button>
+          <p class="form-status" data-rsvp-status role="status" aria-live="polite"></p>
+          <button class="button button--secondary rsvp-whatsapp-fallback" type="button" data-rsvp-whatsapp-fallback hidden>الإرسال عبر واتساب بدلًا من ذلك</button>
+        </form>
+
+        <section class="rsvp-success" data-rsvp-success tabindex="-1" role="status" aria-live="polite" aria-atomic="true" aria-labelledby="rsvp-success-title" hidden>
+          <h3 class="display-text" id="rsvp-success-title">تم إرسال طلب التأكيد</h3>
+          <p>شكرًا لك، أرسلنا ردك إلى خدمة قائمة الحضور.</p>
+          <button class="button button--secondary" type="button" data-rsvp-edit>تعديل الرد</button>
+          <small>عند الإرسال مجددًا، سيظهر الرد الجديد كسجل منفصل لصاحبة الدعوة.</small>
+        </section>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" aria-labelledby="closing-title">
+      <img
+        class="site-footer__sparkles"
+        src="assets/media/decorations/sparkles-set.svg"
+        width="240"
+        height="96"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
+      >
+      <h2 class="site-footer__title display-text" id="closing-title">وجودكم بكمّل فرحتنا</h2>
+      <svg class="site-footer__divider motion-stroke" data-motion-stroke viewBox="0 0 800 96" width="800" height="96" aria-hidden="true" focusable="false">
+        <path pathLength="1" d="M24 48H344" />
+        <path pathLength="1" d="M456 48H776" />
+        <path pathLength="1" d="M400 18 430 48 400 78 370 48Z" />
+        <circle pathLength="1" cx="400" cy="48" r="9" />
+      </svg>
+    </footer>
+  </body>
+</html>
