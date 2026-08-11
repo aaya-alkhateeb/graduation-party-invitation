@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="presentation">
+  <g id="cap-body" transform-origin="160px 134px" stroke-linecap="round" stroke-linejoin="round">
+    <g id="cap-crown">
+      <path d="M94 135v46c18 27 114 27 132 0v-46l-66 29Z" fill="#241E20" stroke="#AD8750" stroke-width="3"/>
+      <path d="M160 164v35" fill="none" stroke="#806033" stroke-opacity=".6" stroke-width="2"/>
+    </g>
+    <g id="cap-board">
+      <path d="m160 56 122 54-122 54-122-54Z" fill="#241E20" stroke="#AD8750" stroke-width="3"/>
+    </g>
+  </g>
+  <g id="cap-tassel" transform-origin="236px 90px" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M236 90v75" fill="none" stroke="#681F31" stroke-width="5"/>
+    <path d="m229 165 7 23 7-23Z" fill="#681F31" stroke="#AD8750" stroke-width="2"/>
+    <circle cx="236" cy="90" r="5" fill="#AD8750"/>
+  </g>
+  <g id="cap-sparkle" transform-origin="268px 58px" fill="none" stroke="#C99DA3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M268 43c0 10-6 16-16 16 10 0 16 6 16 16 0-10 6-16 16-16-10 0-16-6-16-16Z"/>
+  </g>
+</svg>

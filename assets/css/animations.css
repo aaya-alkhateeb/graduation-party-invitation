@@ -1,0 +1,318 @@
+.site-nav a,
+.button,
+.choice-list label,
+.field input:not([type="radio"]),
+.field textarea {
+  transition:
+    color var(--motion-fast) var(--ease-standard),
+    background-color var(--motion-fast) var(--ease-standard),
+    border-color var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard),
+    box-shadow var(--motion-fast) var(--ease-standard);
+}
+
+.button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.show-opening .opening-screen__mark {
+  animation: opening-mark-in 520ms var(--ease-emphasis) both;
+}
+
+.show-opening .opening-screen__mark img {
+  animation: opening-cap-settle 560ms var(--ease-emphasis) both;
+}
+
+.opening-screen.is-leaving {
+  animation: opening-screen-out 180ms var(--ease-standard) both;
+}
+
+/* Content is visible by default. Only a fully initialized motion layer may hide it. */
+.motion-enabled .motion-reveal:not(.is-revealed) {
+  opacity: 0;
+  transform: translate3d(var(--motion-x, 0), var(--motion-y, 0.65rem), 0);
+}
+
+.motion-enabled .motion-reveal {
+  transition:
+    opacity var(--motion-reveal) var(--ease-emphasis),
+    transform var(--motion-reveal) var(--ease-emphasis);
+  transition-delay: var(--motion-delay, 0ms);
+}
+
+.motion-enabled .motion-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.motion-stroke {
+  color: var(--color-gold);
+  overflow: visible;
+}
+
+.motion-stroke path,
+.motion-stroke circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.motion-enabled .motion-stroke path,
+.motion-enabled .motion-stroke circle {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.motion-enabled .motion-stroke.is-revealed path,
+.motion-enabled .motion-stroke.is-revealed circle {
+  animation: draw-gold-stroke var(--motion-reveal) var(--ease-standard) forwards;
+  animation-delay: var(--motion-delay, 0ms);
+}
+
+/* Hero begins only after the opening screen has yielded. */
+.motion-enabled:not(.hero-ready) .hero__copy > *,
+.motion-enabled:not(.hero-ready) .hero-portrait,
+.motion-enabled:not(.hero-ready) .hero__confetti {
+  opacity: 0;
+}
+
+.motion-enabled.hero-ready .hero__occasion,
+.motion-enabled.hero-ready .hero__invitation,
+.motion-enabled.hero-ready .hero__divider,
+.motion-enabled.hero-ready .hero__cta,
+.motion-enabled.hero-ready .hero__sparkles {
+  animation: hero-copy-in var(--motion-slow) var(--ease-emphasis) both;
+}
+
+.motion-enabled.hero-ready .hero__occasion { animation-delay: 0ms; }
+.motion-enabled.hero-ready .hero__invitation { animation-delay: 45ms; }
+.motion-enabled.hero-ready .hero__divider { animation-delay: 135ms; }
+.motion-enabled.hero-ready .hero__cta { animation-delay: 180ms; }
+.motion-enabled.hero-ready .hero__sparkles { animation-delay: 180ms; }
+
+.motion-enabled.hero-ready .hero__cta {
+  animation-name: hero-cta-in;
+}
+
+.motion-enabled.hero-ready .hero-portrait--first,
+.motion-enabled.hero-ready .hero-portrait--second {
+  animation: hero-portrait-in 560ms var(--ease-emphasis) both;
+  animation-delay: 60ms;
+}
+
+.motion-enabled.hero-ready .hero-portrait--first { --portrait-slide: 1.5rem; }
+.motion-enabled.hero-ready .hero-portrait--second { --portrait-slide: -1.5rem; }
+
+.motion-enabled.hero-ready .hero__confetti {
+  animation: hero-confetti-in 480ms var(--ease-standard) 180ms both;
+}
+
+.hero-portrait__cap {
+  --cap-rotate: 0deg;
+  --cap-sway: 1deg;
+}
+
+.hero-portrait--first .hero-portrait__cap { --cap-rotate: -8deg; }
+.hero-portrait--second .hero-portrait__cap {
+  --cap-rotate: 8deg;
+  --cap-sway: -1deg;
+}
+
+.motion-enabled .hero-portrait__cap {
+  transform: rotate(var(--cap-rotate));
+}
+
+.motion-enabled .is-motion-active .hero-portrait__cap {
+  animation: cap-drift 10s ease-in-out infinite alternate;
+}
+
+.motion-enabled.hero-ready .is-motion-active .motion-sparkle {
+  animation: sparkle-breathe 7s ease-in-out infinite alternate;
+}
+
+.motion-enabled .countdown-section.is-motion-active .countdown-section__inner::before {
+  animation: background-cap-drift 12s ease-in-out infinite alternate;
+}
+
+.page-hidden .motion-sparkle,
+.page-hidden .hero-portrait__cap,
+.page-hidden .countdown-section__inner::before {
+  animation-play-state: paused !important;
+}
+
+.motion-parallax {
+  --parallax-y: 0px;
+  transform: translate3d(0, var(--parallax-y), 0);
+}
+
+.is-motion-active .motion-parallax {
+  will-change: transform;
+}
+
+.motion-feedback {
+  animation: feedback-settle 260ms var(--ease-emphasis) both;
+}
+
+.motion-feedback--error {
+  animation-name: feedback-error;
+}
+
+.rsvp-success {
+  transform-origin: center top;
+}
+
+.countdown-grid strong {
+  display: inline-block;
+  min-inline-size: 2ch;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes opening-mark-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes opening-cap-settle {
+  from { opacity: 0; transform: translateY(-16%) rotate(-3deg); }
+  to { opacity: 1; transform: translateY(-12%) rotate(0deg); }
+}
+
+@keyframes opening-screen-out {
+  to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes hero-copy-in {
+  from { opacity: 0; transform: translate3d(0, 0.65rem, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes hero-cta-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-portrait-in {
+  from { opacity: 0; transform: translate3d(var(--portrait-slide), 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes hero-confetti-in {
+  from { opacity: 0; transform: translateX(50%) translateY(0.45rem); }
+  to { opacity: 0.25; transform: translateX(50%) translateY(0); }
+}
+
+@keyframes draw-gold-stroke {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes sparkle-breathe {
+  from { opacity: 0.52; transform: translate3d(0, 0, 0) scale(0.99); }
+  to { opacity: 0.65; transform: translate3d(0, -0.12rem, 0) scale(1.01); }
+}
+
+@keyframes cap-drift {
+  from { transform: translate3d(0, 0, 0) rotate(var(--cap-rotate)); }
+  to { transform: translate3d(0, -0.2rem, 0) rotate(calc(var(--cap-rotate) + var(--cap-sway))); }
+}
+
+@keyframes background-cap-drift {
+  from { transform: translate3d(0, 0, 0) rotate(8deg); }
+  to { transform: translate3d(0, -0.25rem, 0) rotate(10deg); }
+}
+
+@keyframes feedback-settle {
+  from { opacity: 0.55; transform: translate3d(0, 0.25rem, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes feedback-error {
+  from { opacity: 0.65; }
+  to { opacity: 1; }
+}
+
+@keyframes rsvp-spinner {
+  to { transform: rotate(1turn); }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-nav a:hover { color: var(--color-burgundy); }
+
+  .button:not([aria-disabled="true"]):not(:disabled):hover {
+    transform: translateY(-2px);
+  }
+
+  .button--primary:not(:disabled):hover {
+    box-shadow: 0 12px 28px rgb(104 31 49 / 22%);
+  }
+
+  .button--secondary:not([aria-disabled="true"]):not(:disabled):hover {
+    background: rgb(173 135 80 / 10%);
+    border-color: var(--color-gold-dark);
+  }
+}
+
+.button:not([aria-disabled="true"]):not(:disabled):active {
+  transform: translateY(0) scale(0.985);
+  transition-duration: 140ms;
+}
+
+.field input:not([type="radio"]):focus,
+.field textarea:focus {
+  border-color: var(--color-burgundy);
+}
+
+.choice-list label:has(input:checked) {
+  color: var(--color-burgundy-dark);
+  background: rgb(201 157 163 / 14%);
+  border-color: var(--color-burgundy);
+}
+
+.choice-list label:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  box-shadow: var(--shadow-focus);
+}
+
+@media (max-width: 47.999rem) {
+  .motion-parallax {
+    transform: none !important;
+    will-change: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .opening-screen { display: none !important; }
+
+  .motion-enabled .motion-reveal,
+  .motion-enabled .hero__copy > *,
+  .motion-enabled .hero-portrait,
+  .motion-enabled .hero__confetti {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .motion-enabled .motion-stroke path,
+  .motion-enabled .motion-stroke circle {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .motion-parallax,
+  .hero-portrait__cap {
+    transform: none !important;
+    will-change: auto !important;
+  }
+}

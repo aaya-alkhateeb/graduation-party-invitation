@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="grad-confetti-star4" viewBox="0 0 32 32">
+    <path d="M16 2c0 9-5 14-14 14 9 0 14 5 14 14 0-9 5-14 14-14-9 0-14-5-14-14Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </symbol>
+  <symbol id="grad-confetti-diamond" viewBox="0 0 24 24">
+    <path d="m12 2 10 10-10 10L2 12Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="grad-confetti-ribbon" viewBox="0 0 32 48">
+    <path d="M6 4c22 5 23 23 9 32-6 4-7 7-7 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"/>
+  </symbol>
+  <symbol id="grad-confetti-dot" viewBox="0 0 16 16">
+    <circle cx="8" cy="8" r="6" fill="currentColor"/>
+  </symbol>
+</svg>

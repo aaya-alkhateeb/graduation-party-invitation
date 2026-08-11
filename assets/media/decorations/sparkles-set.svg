@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" role="presentation">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g id="sparkle-large" stroke="#AD8750" stroke-width="2">
+      <path d="M48 13c0 22-11 33-33 33 22 0 33 11 33 33 0-22 11-33 33-33-22 0-33-11-33-33Z"/>
+    </g>
+    <g id="sparkle-rose" stroke="#C99DA3" stroke-width="2">
+      <path d="M123 25c0 13-7 20-20 20 13 0 20 7 20 20 0-13 7-20 20-20-13 0-20-7-20-20Z"/>
+    </g>
+    <g id="sparkle-burgundy" stroke="#681F31" stroke-width="2">
+      <path d="M190 12c0 16-8 24-24 24 16 0 24 8 24 24 0-16 8-24 24-24-16 0-24-8-24-24Z"/>
+    </g>
+    <circle cx="151" cy="76" r="4" fill="#AD8750" stroke="none"/>
+    <circle cx="221" cy="70" r="3" fill="#C99DA3" stroke="none"/>
+    <path d="m92 69 7 7-7 7-7-7Z" fill="#681F31" stroke="none"/>
+  </g>
+</svg>

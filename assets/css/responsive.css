@@ -1,0 +1,148 @@
+/* Mobile First: نقاط الانكسار مبنية على المحتوى لا على أسماء أجهزة. */
+@media (min-width: 36rem) {
+  .hero__layout {
+    padding-block-end: var(--space-5);
+  }
+
+  .hero__portraits {
+    min-block-size: 30rem;
+  }
+
+  .hero-portrait__stage {
+    block-size: 29rem;
+  }
+}
+
+@media (max-width: 35.999rem) {
+  .site-header__inner {
+    gap: var(--space-2);
+  }
+
+  .site-mark {
+    flex: 0 0 auto;
+  }
+
+  .site-nav {
+    justify-content: flex-start;
+    max-inline-size: 58%;
+    mask-image: linear-gradient(to left, #000 82%, transparent);
+  }
+
+  .site-nav a:not([data-mobile-nav]) {
+    display: none;
+  }
+
+  .event-detail {
+    grid-template-columns: 5rem minmax(0, 1fr);
+  }
+
+  .choice-list {
+    grid-template-columns: 1fr;
+  }
+
+  .invitation-actions .button,
+  .rsvp-form .button,
+  .location-card__actions .button {
+    inline-size: 100%;
+  }
+
+  .location-card__map iframe {
+    block-size: 19rem;
+  }
+
+  .countdown-grid {
+    padding-inline: 0.12rem;
+  }
+}
+
+@media (min-width: 40rem) {
+  .graduate-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(3rem, 7vw, 7rem);
+  }
+
+  .graduate-story--naama {
+    margin-block-start: clamp(3rem, 7vw, 5rem);
+  }
+
+}
+
+@media (min-width: 48rem) {
+  .site-header {
+    position: sticky;
+    inset-block-start: 0;
+    backdrop-filter: blur(12px);
+  }
+
+  .site-nav {
+    gap: var(--space-4);
+  }
+
+  .hero::before {
+    inset-block-start: 10%;
+    inset-inline-end: -9%;
+  }
+
+  .hero::after {
+    inset-block-end: -28%;
+    inset-inline-start: -9%;
+  }
+
+  .hero__occasion {
+    font-size: var(--text-xl);
+  }
+
+  .hero__invitation {
+    font-size: var(--text-sm);
+  }
+
+  .hero-portrait__cap {
+    inline-size: clamp(3.25rem, 5vw, 5.25rem);
+  }
+
+  .hero__sparkles {
+    inset-block-start: 37%;
+    inset-inline-start: -3.2rem;
+    inline-size: 8.5rem;
+  }
+
+  .hero__confetti {
+    inline-size: min(82%, 62rem);
+  }
+
+  .hero__corner {
+    opacity: 0.56;
+  }
+
+  .event-section__layout {
+    grid-template-columns: minmax(16rem, 0.76fr) minmax(24rem, 1.24fr);
+    align-items: center;
+  }
+
+  .location-section__layout {
+    grid-template-columns: minmax(0, 0.85fr) minmax(20rem, 1.15fr);
+    align-items: center;
+  }
+
+}
+
+@media (min-width: 48rem) and (max-height: 44rem) {
+  :root {
+    --section-space: clamp(3rem, 9vh, 4rem);
+  }
+}
+
+@media (forced-colors: active) {
+  .hero-portrait__stage,
+  .countdown-grid,
+  .graduate-story__grade,
+  .location-card,
+  .field--choice {
+    border: var(--border-medium) solid CanvasText;
+  }
+
+  .countdown-grid span:not(:first-child)::after,
+  .countdown-grid::before {
+    background: CanvasText;
+  }
+}
